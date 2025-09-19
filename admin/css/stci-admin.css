@@ -1,0 +1,4 @@
+.stci-tab { display:none; }
+.stci-tab.active { display:block; }
+.stci-wrap .form-table th { width:220px; }
+#stci-ajax-feedback { font-weight:600; }
